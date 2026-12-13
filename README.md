@@ -1,11 +1,12 @@
 # BiteFoundry Skills
 
-Agent skills for QA, dogfooding, contract auditing, and cross-repo variant hunting across the [BiteFoundry](https://github.com/BiteFoundry) Rust terminal & MCP suite (and compatible CLI/TUI/MCP apps).
+Agent skills for proportionate engineering (`anti-defensive-build`), QA, dogfooding, contract auditing, and cross-repo variant hunting — built for coding agents and the [BiteFoundry](https://github.com/BiteFoundry) Rust terminal & MCP suite.
 
 ## Included Skills
 
 | Skill | Path | Purpose |
 |---|---|---|
+| `anti-defensive-build` | [`skills/anti-defensive-build/SKILL.md`](skills/anti-defensive-build/SKILL.md) | Keeps feature work proportionate — stops a 50-line feature from arriving as a 5,000-line fortress of guards, refusals, "unknown" states, receipts, flags, and disclaimers while preserving security, user-data, and non-repeatable delivery protections. Includes [`references/brief-wording.md`](skills/anti-defensive-build/references/brief-wording.md) and [`references/shapes.md`](skills/anti-defensive-build/references/shapes.md). |
 | `bitefoundry-dogfood` | [`skills/bitefoundry-dogfood/SKILL.md`](skills/bitefoundry-dogfood/SKILL.md) | Black-box TUI/CLI/MCP dogfooding through `tmux` + stdio MCP using 4 human personas and 1 AI agent persona. Includes [`scripts/tui.sh`](skills/bitefoundry-dogfood/scripts/tui.sh) and [`scripts/mcp_call.py`](skills/bitefoundry-dogfood/scripts/mcp_call.py). |
 | `bitefoundry-contract-audit` | [`skills/bitefoundry-contract-audit/SKILL.md`](skills/bitefoundry-contract-audit/SKILL.md) | Audits Rust CLI/TUI/MCP/daemon apps for silent error swallowing on write paths, non-idempotent HTTP retries, and external API contract mismatches against official upstream specs. |
 | `bitefoundry-fleet-hunt` | [`skills/bitefoundry-fleet-hunt/SKILL.md`](skills/bitefoundry-fleet-hunt/SKILL.md) | Sweeps a confirmed bug, bad pattern, or `bitefoundry-kit` bypass across all sibling BiteFoundry product repositories in parallel with independent false-positive verification. |
@@ -21,6 +22,7 @@ npx skills add BiteFoundry/skills
 Or install a single skill:
 
 ```bash
+npx skills add BiteFoundry/skills --skill anti-defensive-build
 npx skills add BiteFoundry/skills --skill bitefoundry-dogfood
 npx skills add BiteFoundry/skills --skill bitefoundry-contract-audit
 npx skills add BiteFoundry/skills --skill bitefoundry-fleet-hunt
