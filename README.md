@@ -10,6 +10,7 @@ Agent skills for proportionate engineering (`anti-defensive-build`), QA, dogfood
 | `bitefoundry-dogfood` | [`skills/bitefoundry-dogfood/SKILL.md`](skills/bitefoundry-dogfood/SKILL.md) | Black-box TUI/CLI/MCP dogfooding through `tmux` + stdio MCP using 4 human personas and 1 AI agent persona. Includes [`scripts/tui.sh`](skills/bitefoundry-dogfood/scripts/tui.sh) and [`scripts/mcp_call.py`](skills/bitefoundry-dogfood/scripts/mcp_call.py). |
 | `bitefoundry-contract-audit` | [`skills/bitefoundry-contract-audit/SKILL.md`](skills/bitefoundry-contract-audit/SKILL.md) | Audits Rust CLI/TUI/MCP/daemon apps for silent error swallowing on write paths, non-idempotent HTTP retries, and external API contract mismatches against official upstream specs. |
 | `bitefoundry-fleet-hunt` | [`skills/bitefoundry-fleet-hunt/SKILL.md`](skills/bitefoundry-fleet-hunt/SKILL.md) | Sweeps a confirmed bug, bad pattern, or `bitefoundry-kit` bypass across all sibling BiteFoundry product repositories in parallel with independent false-positive verification. |
+| `six-platform-rust-release` | [`skills/six-platform-rust-release/SKILL.md`](skills/six-platform-rust-release/SKILL.md) | Builds, tests, and releases Rust apps across six platforms via `BiteFoundry/.github` `reusable-rust-release.yml` (Cloud CI, npm Trusted Publishing) or the two-host local hybrid pipeline (Approach B). |
 
 ## Install
 
@@ -26,6 +27,7 @@ npx skills add BiteFoundry/skills --skill anti-defensive-build
 npx skills add BiteFoundry/skills --skill bitefoundry-dogfood
 npx skills add BiteFoundry/skills --skill bitefoundry-contract-audit
 npx skills add BiteFoundry/skills --skill bitefoundry-fleet-hunt
+npx skills add BiteFoundry/skills --skill six-platform-rust-release
 ```
 
 ### Manual Copy
